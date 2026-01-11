@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sign Up | CycleSync Athletics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-body">
+
+  <div class="auth-container">
+    <h1>Create Your Account</h1>
+    <p>Start training with your biology, not against it</p>
+    <script src="script.js"></script>
+
+    <form class="auth-form">
+
+      <label>Full Name</label>
+      <input type="text" placeholder="Jane Doe" required />
+
+      <label>Email</label>
+      <input type="email" placeholder="you@example.com" required />
+
+      <label>Password</label>
+      <input type="password" placeholder="Minimum 8 characters" required />
+
+      <label>Confirm Password</label>
+      <input type="password" required />
+
+    <form class="auth-form" id="signup-form">
+    <input id="signup-name" type="text" />
+    <input id="signup-email" type="email" />
+    <input id="signup-password" type="password" />
+    <input id="signup-confirm" type="password" />
+    </form>
+
+      <label>
+        <input type="checkbox" required />
+        I agree to the Terms & Privacy Policy
+      </label>
+
+      <button type="submit" class="primary-btn full-width">
+        Create Account
+      </button>
+    </form>
+
+    <p class="auth-footer">
+      Already have an account?
+      <a href="login.html">Log in</a>
+    </p>
+  </div>
+
+</body>
+</html>
